@@ -1,0 +1,37 @@
+{
+  "name": "learn-yellow",
+  "version": "1.0.0",
+  "description": "وب‌سایت آموزش برنامه‌نویسی به زبان فارسی",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.10.0",
+    "@codemirror/commands": "^6.2.2",
+    "@codemirror/lang-css": "^6.2.1",
+    "@codemirror/lang-html": "^6.4.6",
+    "@codemirror/lang-javascript": "^6.1.7",
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/lang-python": "^6.1.2",
+    "@codemirror/language": "^6.9.1",
+    "@codemirror/lint": "^6.3.0",
+    "@codemirror/state": "^6.2.1",
+    "@codemirror/theme-one-dark": "^6.1.2",
+    "@codemirror/view": "^6.21.3",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.1",
+    "pinia": "^2.1.7",
+    "pyodide": "^0.24.1",
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.4.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.3.6",
+    "vite": "^4.5.0"
+  }
+}
